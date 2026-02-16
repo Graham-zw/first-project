@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Car Rental</title>
+<style>
+body{font-family:Arial;margin:0;background:#f4f4f4}
+nav{background:#222;color:#fff;padding:15px;text-align:center}
+section{padding:30px;text-align:center}
+.cars{display:flex;justify-content:center;gap:20px;flex-wrap:wrap}
+.card{background:#fff;padding:15px;width:200px;border-radius:8px;box-shadow:0 0 10px #ccc}
+button{background:#222;color:#fff;border:none;padding:8px 15px;border-radius:5px;cursor:pointer}
+button:hover{background:#555}
+form{max-width:300px;margin:auto;display:flex;flex-direction:column;gap:10px}
+input,select{padding:8px}
+footer{background:#222;color:#fff;text-align:center;padding:10px;margin-top:20px}
+</style>
+</head>
+<body>
+
+<nav><h2>Grays Rental</h2></nav>
+
+<section>
+<h3>Available Cars</h3>
+<div class="cars">
+  <div class="card">
+    <h4>Toyota Corolla</h4>
+    <p>$40/day</p>
+    <button>Rent</button>
+  </div>
+  <div class="card">
+    <h4>Honda Civic</h4>
+    <p>$50/day</p>
+    <button>Rent</button>
+  </div>
+</div>
+</section>
+
+<section>
+<h3>Book a Car</h3>
+<form>
+  <input type="text" placeholder="Full Name" required>
+  <input type="email" placeholder="Email" required>
+  <select required>
+    <option>Select Car</option>
+    <option>Toyota Corolla</option>
+    <option>Honda Civic</option>
+  </select>
+  <button type="submit">Confirm</button>
+</form>
+</section>
+
+<footer>© 2026 QuickRent</footer>
+
+</body>
+</html>
